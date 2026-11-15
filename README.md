@@ -7,8 +7,8 @@ Public privacy-policy pages for my apps, served by GitHub Pages from `main` (roo
 | Open Layout | https://quangnguyenvinh.github.io/app-privacy/open-layout/ | `open-layout/index.md` |
 | LiScan | https://quangnguyenvinh.github.io/app-privacy/liscan/ | `liscan/index.md` |
 
-LiScan's App Store listing still points at the older
-[liscan-privacy](https://quangnguyenvinh.github.io/liscan-privacy/) page; keep both copies in sync until that URL is switched.
+LiScan's App Store listing uses the URL above (since version 1.1). The older
+[liscan-privacy](https://quangnguyenvinh.github.io/liscan-privacy/) page is no longer used.
 
 ## Adding an app
 
