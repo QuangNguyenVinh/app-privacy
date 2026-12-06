@@ -10,5 +10,6 @@ Privacy policies for apps by Quang Nguyen. None of these apps collect personal d
 |---|---|
 | Open Layout | [open-layout/](open-layout/) |
 | LiScan | [liscan/](liscan/) |
+| Wordsnap | [wordsnap/](wordsnap/) |
 
 Contact: quang.nguyenvinh98@gmail.com
