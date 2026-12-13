@@ -7,6 +7,7 @@ Public privacy-policy pages for my apps, served by GitHub Pages from `main` (roo
 | Open Layout | https://quangnguyenvinh.github.io/app-privacy/open-layout/ | `open-layout/index.md` |
 | LiScan | https://quangnguyenvinh.github.io/app-privacy/liscan/ | `liscan/index.md` |
 | Wordsnap | https://quangnguyenvinh.github.io/app-privacy/wordsnap/ | `wordsnap/index.md` (source: p2f repo `docs/privacy-policy.md`) |
+| SHIFT | https://quangnguyenvinh.github.io/app-privacy/shift/ | `shift/index.md` (source: shift repo `docs/release/PRIVACY_POLICY.md`) |
 
 LiScan's App Store listing uses the URL above (since version 1.1). The older
 [liscan-privacy](https://quangnguyenvinh.github.io/liscan-privacy/) page is no longer used.
